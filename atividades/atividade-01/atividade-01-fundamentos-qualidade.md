@@ -52,4 +52,5 @@ Claude
 Apoio para estruturar o documento e sugerir exemplos de necessidades implícitas e de características da ISO/IEC 25010.
 
 **Como as respostas foram verificadas:**
-Conferi as características no material de aula, testei a aplicação por conta própria e revisei os textos para conseguir explicá-los na defesa.
+Conferiu cada observação da Tarefa 2 com as minhas capturas de tela, mantendo apenas o que aparece nas imagens. Revisou os requisitos, as características e as justificativas da Tarefa 3 comparando com o material da disciplina e com o comportamento que observou na aplicação, e ajustou o que não correspondia.
+
